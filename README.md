@@ -7,6 +7,8 @@
 
 Open-source React Native (Expo) template for a Pythagorean numerology app: Life Path, full numerology chart, Personal Year forecast, two-person compatibility, and the full meaning library for numbers 1 to 9 plus Master Numbers 11, 22, and 33. Built on the [Roxy](https://roxyapi.com) Numerology API and the official [@roxyapi/sdk](https://www.npmjs.com/package/@roxyapi/sdk). One API key, every numerology endpoint, full control over your native UI.
 
+MIT licensed. Runs on a RoxyAPI key: a free 14-day trial key on request at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial), or any plan from $39 a month for every domain.
+
 Fork it, set one environment variable, and ship.
 
 ## Screenshots
@@ -54,7 +56,7 @@ npm install
 
 ### 2. Get your API key
 
-Get instant access at **[roxyapi.com/pricing](https://roxyapi.com/pricing)**. One key unlocks every numerology endpoint. Add it to `.env`:
+Get instant access at **[roxyapi.com/pricing](https://roxyapi.com/pricing)**, or ask for a free 14-day trial key at [roxyapi.com/contact](https://roxyapi.com/contact?subject=trial). One key unlocks every numerology endpoint. Add it to `.env`:
 
 ```
 EXPO_PUBLIC_ROXY_API_KEY=your-api-key-here
@@ -175,7 +177,7 @@ src/
 
 - **Breadth.** Numerology plus Western astrology, Vedic astrology, forecast, human design, Chinese astrology, feng shui, Mesoamerican astrology, vastu, kabbalah, tarot, biorhythm, ayurveda, I Ching, crystals, dreams, and angel numbers under one key.
 - **Type-safe.** The SDK types come from one OpenAPI pipeline, so response shapes cannot drift from what the API returns.
-- **Eight languages.** Pass `query: { lang }` on the numerology endpoints for interpretations in English, Hindi, Turkish, Spanish, German, Portuguese, French, or Russian.
+- **10+ languages.** Pass `query: { lang }` on the numerology endpoints for interpretations in languages including English, Hindi, Turkish, Spanish, German, Portuguese, French, and Russian.
 - **Remote MCP.** Connect AI agents to every numerology endpoint at `roxyapi.com/mcp/numerology`, no local setup.
 
 ## Links
